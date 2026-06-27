@@ -6,20 +6,20 @@
         path="device/xiaomi/earth"
         remote="github"
         name="LineageOS/android_device_xiaomi_earth"
-        revision="lineage-22.2" />
+        revision="lineage-21" />
 
-    <!-- Device vendor -->
+    <!-- Vendor -->
     <project
         path="vendor/xiaomi/earth"
         remote="github"
         name="TheMuppets/proprietary_vendor_xiaomi_earth"
-        revision="lineage-22.2" />
+        revision="lineage-21" />
 
     <!-- Kernel -->
     <project
         path="kernel/xiaomi/earth"
         remote="github"
         name="LineageOS/android_kernel_xiaomi_earth"
-        revision="lineage-22.2" />
+        revision="lineage-21" />
 
 </manifest>
